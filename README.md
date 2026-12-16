@@ -36,6 +36,8 @@
 - Instant Expose
 - Auto Loot
 - Waypoint Teleport
+- Vacuum
+- Chest Teleport
 
 **Visuals:**
 - ESP 
