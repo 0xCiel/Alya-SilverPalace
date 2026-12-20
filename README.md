@@ -38,6 +38,8 @@
 - Waypoint Teleport
 - Vacuum
 - Chest Teleport
+- Lost Package Teleport
+
 
 **Visuals:**
 - ESP 
@@ -47,6 +49,11 @@
 - Peeking
 - Show Hidden Enemy
 - UID Editor
+- Skin Unlocker
+
+**MISC:**
+- Auto Parry
+- Auto Dodge
 
 **Teleports:**
 - Coordinate Telepor
