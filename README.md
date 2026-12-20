@@ -39,6 +39,7 @@
 - Vacuum
 - Chest Teleport
 - Lost Package Teleport
+- Map Teleport
 
 
 **Visuals:**
