@@ -25,6 +25,11 @@
 - Walk Speed
 - Jump Height
 - NoClip
+- Max Pscyhe
+- Infinite Reactor
+- Infinite Passive/Skill Gauge
+- Infinite Special State Duration
+- No Hitstun
 
 **World:**
 - Global Speed
@@ -55,6 +60,7 @@
 **MISC:**
 - Auto Parry
 - Auto Dodge
+- FPS Unlocker
 
 **Teleports:**
 - Coordinate Telepor
